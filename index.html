@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore — Página da Loja</title>
+</head>
+<body>
+  <header>
+    <h1>TechStore</h1>
+    <p>Suas tecnologias favoritas em um só lugar!</p>
+    <nav>
+      <ul>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#tabela">Preços</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="produtos">
+      <h2>Nossos Produtos</h2>
+      <article>
+        <h3>Notebook</h3>
+        <p>Notebook com 16 GB de RAM, SSD 512 GB e processador de última geração.</p>
+      </article>
+      <article>
+        <h3>Smartphone</h3>
+        <p>Smartphone com câmera de 108 MP, 8 GB de RAM e bateria de 5000 mAh.</p>
+      </article>
+      <article>
+        <h3>Fone de Ouvido</h3>
+        <p>Fone bluetooth com cancelamento de ruído ativo.</p>
+      </article>
+    </section>
+
+    <section id="tabela">
+      <h2>Tabela de Preços</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Produto</th>
+            <th>Categoria</th>
+            <th>Preço</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Notebook</td>
+            <td>Computadores</td>
+            <td>R$ 4.500,00</td>
+          </tr>
+          <tr>
+            <td>Smartphone</td>
+            <td>Celulares</td>
+            <td>R$ 2.200,00</td>
+          </tr>
+          <tr>
+            <td>Fone de Ouvido</td>
+            <td>Acessórios</td>
+            <td>R$ 350,00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contato">
+      <h2>Fale Conosco</h2>
+      <form action="#" method="POST">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required><br><br>
+
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required><br><br>
+
+        <label for="produto">Produto de interesse:</label><br>
+        <select id="produto" name="produto">
+          <option value="notebook">Notebook</option>
+          <option value="smartphone">Smartphone</option>
+          <option value="fone">Fone de Ouvido</option>
+        </select><br><br>
+
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="4" cols="40" placeholder="Escreva sua mensagem..." required></textarea><br><br>
+
+        <button type="submit">Enviar Mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Vinicius Miranda de Farias — Web Academy EAD Turma 3 — 07/12/2026</p>
+  </footer>
+</body>
+</html>
